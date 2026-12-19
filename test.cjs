@@ -1,0 +1,6 @@
+const assert=require('node:assert/strict')
+const run=require('./engine.js')
+const result=run("3,0.3,10,9,10,12,11,8,7,9,12,13,11",null)
+assert.ok(result.length)
+assert.throws(()=>run(''))
+assert.equal(run('2,0,1,1,1,1')[2][1],0);assert.equal(run('2,0,1,2,4,8')[0][1],200)
